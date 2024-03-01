@@ -1,6 +1,4 @@
-# Mac에 설치 하기
-
-## 설치 방법
+# 설치 방법
 
 1. [Zotero 홈페이지](https://www.zotero.org/)에 접속
 
